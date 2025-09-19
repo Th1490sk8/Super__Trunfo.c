@@ -7,7 +7,7 @@
 
 int main() {
     // Declaração das variáveis para a Carta 1
-    char estado1;
+    char  estado1;
     char codigo1[5]; // Ex: A01\0
     char nomeCidade1[50];
     unsigned long int populacao1;
@@ -152,6 +152,52 @@ int main() {
     printf("PIB per Capita: %d\n", pibPerCapitaReais1 > pibPerCapitaReais2);
     printf("Densidade (menor eh melhor): %d\n", densidade1 < densidade2);
     printf("Super Poder: %d\n", superPoder1 > superPoder2);
+
+    // continuação do desafio estrtura de deciçao composta
+
+    printf("\n--- Vencedores por Atributo ---\n");
+
+    if (populacao1 > populacao2) {
+        printf("Carta 1 vence em Populacao.\n");
+    } else if (populacao1 < populacao2) {
+        printf("Carta 2 vence em Populacao.\n");
+    }
+
+    if (area1 > area2) {
+        printf("Carta 1 vence em Area.\n");
+    } else if (area1 < area2) {
+        printf("Carta 2 vence em Area.\n");
+    }
+
+    if (pib1 > pib2) {
+        printf("Carta 1 vence em PIB.\n");
+    } else if (pib1 < pib2) {
+        printf("Carta 2 vence em PIB.\n");
+    }
+
+    if (pontosTuristicos1 > pontosTuristicos2) {
+        printf("Carta 1 vence em Pontos Turisticos.\n");
+    } else if (pontosTuristicos1 < pontosTuristicos2) {
+        printf("Carta 2 vence em Pontos Turisticos.\n");
+    }
+
+    if (pibPerCapitaReais1 > pibPerCapitaReais2) {
+        printf("Carta 1 vence em PIB per Capita.\n");
+    } else if (pibPerCapitaReais1 < pibPerCapitaReais2) {
+        printf("Carta 2 vence em PIB per Capita.\n");
+    }
+
+    if (densidade1 < densidade2) {
+        printf("Carta 1 vence em Densidade Demografica.\n");
+    } else if (densidade1 > densidade2) {
+        printf("Carta 2 vence em Densidade Demografica.\n");
+    }
+
+    if (superPoder1 > superPoder2) {
+        printf("Carta 1 vence em Super Poder.\n");
+    } else if (superPoder1 < superPoder2) {
+        printf("Carta 2 vence em Super Poder.\n");
+    }
 
     printf("\nObrigado por usar o sistema de cadastro do Super Trunfo de Cidades!\n");
 
